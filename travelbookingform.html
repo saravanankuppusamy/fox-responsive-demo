@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Booking Form</title>
+  <link rel="stylesheet" href="travelbookingform.css">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <div class="header">
+        <h1>Travel Booking Form</h1>
+        <p>Responsive form example that fits the original fox-html-demo training flow.</p>
+      </div>
+      <form>
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" type="text" placeholder="Enter your full name" />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Enter your email" />
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" placeholder="Enter your phone number" />
+        </div>
+        <div>
+          <label for="date">Travel Date</label>
+          <input id="date" type="date" />
+        </div>
+        <div>
+          <label for="travelers">Number of Travelers</label>
+          <input id="travelers" type="number" min="1" value="2" />
+        </div>
+        <div>
+          <label for="destination">Destination</label>
+          <select id="destination">
+            <option>Paris</option>
+            <option>Zurich</option>
+            <option>Singapore</option>
+          </select>
+        </div>
+        <div>
+          <label>Travel Class</label>
+          <div class="options">
+            <label><input type="radio" name="class" checked /> Economy</label>
+            <label><input type="radio" name="class" /> Business</label>
+          </div>
+        </div>
+        <div>
+          <label>Extras</label>
+          <div class="options">
+            <label><input type="checkbox" /> Meal</label>
+            <label><input type="checkbox" /> Hotel</label>
+            <label><input type="checkbox" /> Airport Pickup</label>
+          </div>
+        </div>
+        <div class="full">
+          <label for="requests">Special Requests</label>
+          <textarea id="requests" rows="5" placeholder="Enter any special requests"></textarea>
+        </div>
+        <div class="full actions">
+          <button class="primary" type="submit">Book Now</button>
+          <button class="secondary" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="note">
+      You can use this page to teach responsive forms, input grouping, label alignment,
+      and how CSS Grid can make forms adapt cleanly from two columns on desktop to one column on mobile.
+    </div>
+  </div>
+</body>
+</html>

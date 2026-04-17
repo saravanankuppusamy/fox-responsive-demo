@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyLine Travels - Bootstrap Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SkyLine Travels</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Book Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-white border-bottom">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold">Book your dream vacation today</h1>
+          <p class="lead text-secondary">This page shows how Bootstrap speeds up responsive layouts using ready-made classes, grid columns, cards, forms, spacing utilities, and navbar components.</p>
+          <a href="#booking" class="btn btn-primary btn-lg me-2">Start Booking</a>
+          <a href="travelpagelayout.html" class="btn btn-outline-primary btn-lg">See Grid Example</a>
+        </div>
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-4 shadow" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Beach vacation view">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="py-5" id="packages">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Popular Packages</h2>
+          <p class="text-secondary">Responsive cards with Bootstrap grid classes</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h3 class="h5 card-title">Miami Beach Holiday</h3>
+                <p class="card-text">3 days and 2 nights with hotel stay and breakfast.</p>
+                <span class="badge text-bg-primary">3 Days</span>
+                <span class="badge text-bg-light border ms-1">$1200</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h3 class="h5 card-title">Swiss Adventure Trip</h3>
+                <p class="card-text">5 days and 4 nights with sightseeing and campfire.</p>
+                <span class="badge text-bg-primary">5 Days</span>
+                <span class="badge text-bg-light border ms-1">$2000</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h3 class="h5 card-title">Paris Heritage Tour</h3>
+                <p class="card-text">2 days city tour covering palaces and museums.</p>
+                <span class="badge text-bg-primary">2 Days</span>
+                <span class="badge text-bg-light border ms-1">$1000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-white" id="pricing">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2 class="fw-bold">Why choose us?</h2>
+            <div class="row g-3 mt-1">
+              <div class="col-sm-6"><div class="p-3 border rounded-4 h-100 bg-light">Affordable packages</div></div>
+              <div class="col-sm-6"><div class="p-3 border rounded-4 h-100 bg-light">Trusted travel guides</div></div>
+              <div class="col-sm-6"><div class="p-3 border rounded-4 h-100 bg-light">Flexible bookings</div></div>
+              <div class="col-sm-6"><div class="p-3 border rounded-4 h-100 bg-light">24/7 customer support</div></div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="card shadow-sm border-0 rounded-4">
+              <div class="card-body p-4">
+                <h3 class="h4">Teaching points</h3>
+                <ul class="mb-0">
+                  <li>Bootstrap grid: <code>row</code> and <code>col-*</code></li>
+                  <li>Utility classes for spacing and alignment</li>
+                  <li>Responsive navbar, cards, forms, and buttons</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5" id="booking">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card shadow border-0 rounded-4">
+              <div class="card-body p-4 p-md-5">
+                <h2 class="fw-bold mb-4">Book Your Trip</h2>
+                <form class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Travel Date</label>
+                    <input type="date" class="form-control">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Travelers</label>
+                    <input type="number" class="form-control" min="1" value="2">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Choose Package</label>
+                    <select class="form-select">
+                      <option>Miami Beach Holiday</option>
+                      <option>Swiss Adventure Trip</option>
+                      <option>Paris Heritage Tour</option>
+                    </select>
+                  </div>
+                  <div class="col-12 d-grid d-sm-flex gap-2">
+                    <button class="btn btn-primary" type="submit">Submit Booking</button>
+                    <button class="btn btn-outline-secondary" type="reset">Clear Form</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 bg-dark text-white" id="contact">
+    <div class="container text-center">
+      <p class="mb-1">Contact us: info@skylinetravels.com</p>
+      <small>© 2026 SkyLine Travels - Bootstrap training example</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

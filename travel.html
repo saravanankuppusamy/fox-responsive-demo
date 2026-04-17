@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Resources - Flexbox Layout</title>
+  <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <h1>Travel Resources</h1>
+        <div class="nav-links">
+          <a href="#destinations">Destinations</a>
+          <a href="#steps">Booking Steps</a>
+          <a href="travelbookingform.html">Booking Form</a>
+        </div>
+      </nav>
+      <section class="hero">
+        <div class="hero-text">
+          <h2>Learn responsive design using Flexbox</h2>
+          <p>
+            This page demonstrates how Flexbox helps arrange navigation, hero content,
+            destination cards, and booking steps in a clean one-dimensional flow.
+          </p>
+        </div>
+        <div class="hero-box">
+          <h3>Teaching points</h3>
+          <ul>
+            <li><strong>display: flex</strong> for rows and columns</li>
+            <li><strong>flex-wrap</strong> for responsive wrapping</li>
+            <li><strong>justify-content</strong> and <strong>align-items</strong> for alignment</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="destinations">
+      <h2 class="section-title">Popular Destinations</h2>
+      <div class="destinations">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="Paris city view" />
+          <div class="card-content">
+            <h3>Paris</h3>
+            <p>Explore museums, riverside walks, and iconic landmarks in a compact city break.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=900&q=80" alt="Zurich scenic view" />
+          <div class="card-content">
+            <h3>Zurich</h3>
+            <p>Enjoy lake views, mountain day trips, and a calm city atmosphere.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=900&q=80" alt="Singapore skyline" />
+          <div class="card-content">
+            <h3>Singapore</h3>
+            <p>Mix food trails, modern attractions, and family-friendly experiences.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="steps">
+      <h2 class="section-title">Booking Steps</h2>
+      <div class="steps">
+        <div class="step">1. Select your destination</div>
+        <div class="step">2. Choose travel dates</div>
+        <div class="step">3. Confirm package details</div>
+        <div class="step">4. Submit the booking form</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Flexbox training example for fox-html-demo</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel World - CSS Grid Layout</title>
+  <link rel="stylesheet" href="travelpagelayout.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="container">
+        <h1>Travel World</h1>
+        <p>Your trusted travel partner</p>
+        <nav>
+          <ul>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#tips">Travel Tips</a></li>
+            <li><a href="travel.html">Flex Demo</a></li>
+            <li><a href="skylinetravels.html">Bootstrap Demo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h2>Learn responsive page structure with CSS Grid</h2>
+        <p>This page uses Grid for the overall layout, card arrangement, and sidebar stacking.</p>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section class="main-grid" id="featured">
+        <article class="card">
+          <span class="badge">Destination</span>
+          <h3>Miami</h3>
+          <p>Enjoy beaches, food, and nightlife with a short coastal getaway package.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Adventure</span>
+          <h3>Swiss Vacation</h3>
+          <p>Perfect for mountains, scenic train rides, and outdoor lovers.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Culture</span>
+          <h3>Paris City Break</h3>
+          <p>Visit museums, cafes, and heritage landmarks in a weekend plan.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Family</span>
+          <h3>Singapore Highlights</h3>
+          <p>Combine attractions, gardens, and food experiences for all age groups.</p>
+        </article>
+      </section>
+
+      <aside class="sidebar">
+        <section class="panel" id="tips">
+          <h3>Travel Tips</h3>
+          <ul>
+            <li>Carry valid ID and booking documents.</li>
+            <li>Book early for better prices.</li>
+            <li>Check weather before packing.</li>
+            <li>Keep emergency contacts accessible.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h3>Teaching points</h3>
+          <ul>
+            <li><strong>grid-template-columns</strong> for page regions</li>
+            <li><strong>repeat(auto-fit, minmax())</strong> for responsive cards</li>
+            <li>Easy two-dimensional layout control</li>
+          </ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="container">© 2026 Travel World. Responsive Grid training example.</div>
+    </footer>
+  </div>
+</body>
+</html>
